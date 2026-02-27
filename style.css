@@ -1,0 +1,50 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+#board {
+    width: 500px;
+    height: 500px;
+    display: grid;
+    grid-template-columns: repeat(10, 1fr); /* 10 columns */
+    grid-template-rows: repeat(10, 1fr);    /* 10 rows */
+    border: 5px solid #333;
+    position: relative;
+}
+
+.box {
+    border: 1px solid rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Yellow aur Orange boxes ka pattern */
+.box:nth-child(odd) {
+    background-color: #FFEB3B; /* Yellow */
+}
+
+.box:nth-child(even) {
+    background-color: #FF9800; /* Orange */
+}
+
+/* #player {
+    width: 30px;
+    height: 30px;
+    background-color: red;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    transition: all 0.5s ease
+   } */
+
+
+
